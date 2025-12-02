@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SGMS Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <header>
+    <h1>Register</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-card">
+        <h2>Participant Registration</h2>
+        <form id="registrationForm">
+          <input type="text" placeholder="Full Name" required><br><br>
+          <input type="email" placeholder="Email" required><br><br>
+          <input type="text" placeholder="College/Department" required><br><br>
+          <select required>
+            <option value="">Select Sport/Game</option>
+            <option>Football</option>
+            <option>Basketball</option>
+            <option>Badminton</option>
+            <option>Table Tennis</option>
+            <option>Volleyball</option>
+          </select><br><br>
+          <button type="submit" class="btn">Register</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SGMS College Project</p>
+  </footer>
+
+  <script src="three.min.js"></script>
+  <script src="gsap.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('registrationForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert("Registration Successful!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
